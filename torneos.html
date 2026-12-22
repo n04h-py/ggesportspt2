@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Torneos | GG Esports</title>
+  <meta name="description" content="Participa en torneos semanales de GG Esports, compite con otros jugadores y sube en el ranking de la comunidad.">
+  <link rel="canonical" href="https://ggesportspt2.netlify.app/torneos">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="64x64" href="img/favicon.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GG Esports">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Torneos | GG Esports">
+  <meta property="og:description" content="Participa en torneos semanales de GG Esports, compite con otros jugadores y sube en el ranking de la comunidad.">
+  <meta property="og:url" content="https://ggesportspt2.netlify.app/torneos">
+  <meta property="og:image" content="https://ggesportspt2.netlify.app/img/og-gg-esports.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logotipo de GG Esports">
+
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="icon-calendar-days" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></symbol>
+    <symbol id="icon-gamepad" viewBox="0 0 24 24"><rect x="2.5" y="7" width="19" height="11" rx="5"/><path d="M7.5 10.5v4M5.5 12.5h4"/><circle cx="15.5" cy="11.5" r=".8"/><circle cx="18" cy="13.5" r=".8"/></symbol>
+    <symbol id="icon-medal" viewBox="0 0 24 24"><circle cx="12" cy="15" r="5.5"/><path d="M8.5 10.5 6 3h4l2 4 2-4h4l-2.5 7.5"/></symbol>
+    <symbol id="icon-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H4a3 3 0 0 0 4 4M16 6h4a3 3 0 0 1-4 4"/><path d="M12 13v4M8 21h8M10 17h4v4h-4z"/></symbol>
+    <symbol id="icon-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></symbol>
+    <symbol id="icon-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14c2.6 0 4.5 2 4.5 5"/></symbol>
+  </svg>
+  <header class="site-header" id="cabecera">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="index.html" aria-label="GG Esports, ir al inicio" title="Ir a la página de inicio">
+        <picture>
+          <source media="(min-width: 900px)" srcset="img/logo-gg-esports.webp" type="image/webp">
+          <source srcset="img/logo-gg-esports-small.webp" type="image/webp">
+          <img class="site-header__logo-img" src="img/logo-gg-esports.png" alt="GG Esports" width="304" height="254">
+        </picture>
+      </a>
+      <button class="site-header__burger" id="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal" title="Abrir menú">
+        <span class="site-header__burger-line"></span>
+        <span class="site-header__burger-line"></span>
+        <span class="site-header__burger-line"></span>
+      </button>
+      <nav class="site-nav" id="menu-principal" aria-label="Navegación principal">
+        <ul class="site-nav__list">
+          <li><a href="index.html" class="site-nav__link" title="Ir a la página de inicio">Inicio</a></li>
+          <li><a href="reservas.html#reserva" class="site-nav__link" title="Ir a la página de reservas">Reservar</a></li>
+          <li><a href="torneos.html" aria-current="page" class="site-nav__link site-nav__link--active" title="Ver torneos y eventos">Eventos</a></li>
+          <li><a href="comunidad.html" class="site-nav__link" title="Ir a la comunidad">Comunidad</a></li>
+          <li><a href="contacto.html" class="site-nav__link" title="Ir a la página de contacto">Contacto</a></li>
+        </ul>
+        <div class="site-nav__actions">
+          <a class="btn btn--outline btn--small" href="login.html" title="Iniciar sesión en tu cuenta">Iniciar sesión</a>
+          <a class="btn btn--small" href="registro.html" title="Crear una cuenta nueva">Registrarse</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero hero--photo hero--torneos">
+      <picture class="hero__bg">
+        <source media="(min-width: 1600px)" srcset="img/photo-1542751371-adc38448a05e_avif.webp">
+        <source media="(min-width: 900px)" srcset="img/photo-1542751371-adc38448a05e_avif.webp">
+        <img class="hero__bg-img" src="img/photo-1542751371-adc38448a05e_avif.webp" alt="" width="1600" height="1067">
+      </picture>
+      <div class="container hero__inner">
+        <span class="badge">Torneos GG Esports</span>
+        <h1 class="hero__title">Compite, gana y demuestra tu <span class="hero__accent">nivel</span></h1>
+        <p class="hero__text">Participa en torneos semanales de videojuegos competitivos, juega en equipos preparados y vive la emoción real del esports con la comunidad GG.</p>
+        <div class="btn-group">
+          <a class="btn" href="#inscripcion" title="Apuntarme ahora">Apuntarme ahora</a>
+          <a class="btn btn--outline" href="#torneos" title="Ver torneos">Ver torneos</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">¿Por qué participar?</h2>
+          <p class="section__lead">No es solo jugar una partida. Es competir con ambiente real, conocer jugadores y sentir que cada ronda cuenta.</p>
+        </div>
+        <ul class="grid grid--cards">
+          <li class="grid__item">
+            <article class="card">
+              <span class="card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-trophy"></use></svg></span>
+              <h3 class="card__title">Competición real</h3>
+              <p class="card__text">Torneos organizados con formato claro, rankings y premios.</p>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="card">
+              <span class="card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-gamepad"></use></svg></span>
+              <h3 class="card__title">Equipos preparados</h3>
+              <p class="card__text">Juega con PCs gaming, conexión estable y periféricos profesionales.</p>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="card">
+              <span class="card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-users"></use></svg></span>
+              <h3 class="card__title">Comunidad gamer</h3>
+              <p class="card__text">Conoce jugadores, crea equipo y forma parte de la comunidad GG.</p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--light" id="torneos">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Próximos torneos</h2>
+          <p class="section__lead">Elige tu torneo y reserva tu plaza antes de que se complete el cupo.</p>
+        </div>
+        <ul class="filter" aria-label="Filtrar torneos por juego">
+          <li class="filter__item">
+            <button class="filter__button filter__button--active" type="button" data-filter="todos" aria-pressed="true" title="Mostrar torneos: Todos">Todos</button>
+          </li>
+          <li class="filter__item">
+            <button class="filter__button" type="button" data-filter="valorant" aria-pressed="false" title="Mostrar torneos: Valorant">Valorant</button>
+          </li>
+          <li class="filter__item">
+            <button class="filter__button" type="button" data-filter="ea-fc" aria-pressed="false" title="Mostrar torneos: EA FC">EA FC</button>
+          </li>
+          <li class="filter__item">
+            <button class="filter__button" type="button" data-filter="league-of-legends" aria-pressed="false" title="Mostrar torneos: League of Legends">League of Legends</button>
+          </li>
+        </ul>
+        <ul class="grid grid--cards tournament-list" id="torneos-lista">
+          <li class="grid__item tournament-list__item tournament-list__item--valorant">
+            <article class="tournament">
+              <span class="tag tag--light">Valorant</span>
+              <h3 class="tournament__title">Torneo 5vs5</h3>
+              <p class="tournament__text">Compite con tu squad y sube en el ranking GG.</p>
+              <ul class="tournament__details">
+                <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-calendar-days"></use></svg> Viernes 18:00</li>
+                <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-users"></use></svg> Equipos de 5</li>
+                <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-medal"></use></svg> Premio para finalistas</li>
+              </ul>
+              <a class="btn" href="#inscripcion" title="Inscribirme">Inscribirme</a>
+            </article>
+          </li>
+          <li class="grid__item tournament-list__item tournament-list__item--ea-fc">
+            <article class="tournament">
+              <span class="tag tag--light">EA FC</span>
+              <h3 class="tournament__title">Copa 1vs1</h3>
+              <p class="tournament__text">Demuestra quién manda en el campo.</p>
+              <ul class="tournament__details">
+                <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-calendar-days"></use></svg> Sábado 17:00</li>
+                <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-user"></use></svg> Individual</li>
+                <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-medal"></use></svg> Premio al ganador</li>
+              </ul>
+              <a class="btn" href="#inscripcion" title="Inscribirme">Inscribirme</a>
+            </article>
+          </li>
+          <li class="grid__item tournament-list__item tournament-list__item--league-of-legends">
+            <article class="tournament">
+              <span class="tag tag--light">League of Legends</span>
+              <h3 class="tournament__title">Reto competitivo</h3>
+              <p class="tournament__text">Forma equipo y compite por el top de la comunidad.</p>
+              <ul class="tournament__details">
+                <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-calendar-days"></use></svg> Domingo 18:30</li>
+                <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-users"></use></svg> Equipos de 5</li>
+                <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-medal"></use></svg> Ranking mensual</li>
+              </ul>
+              <a class="btn" href="#inscripcion" title="Inscribirme">Inscribirme</a>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Ranking GG</h2>
+          <p class="section__lead">Los mejores jugadores de la comunidad aparecen en nuestro ranking mensual.</p>
+        </div>
+        <div class="data-table">
+          <table class="data-table__table">
+            <caption class="visually-hidden">Ranking mensual GG Esports</caption>
+            <thead>
+              <tr><th class="data-table__head" scope="col">Posición</th><th class="data-table__head" scope="col">Jugador / Equipo</th><th class="data-table__head" scope="col">Juego</th><th class="data-table__head" scope="col">Puntos</th></tr>
+            </thead>
+            <tbody>
+                  <tr>
+                    <td class="data-table__cell">#1</td>
+                    <td class="data-table__cell">Team BlueFire</td>
+                    <td class="data-table__cell">Valorant</td>
+                    <td class="data-table__cell">1280</td>
+                  </tr>
+                  <tr>
+                    <td class="data-table__cell">#2</td>
+                    <td class="data-table__cell">AlexR</td>
+                    <td class="data-table__cell">EA FC</td>
+                    <td class="data-table__cell">1160</td>
+                  </tr>
+                  <tr>
+                    <td class="data-table__cell">#3</td>
+                    <td class="data-table__cell">GG Wolves</td>
+                    <td class="data-table__cell">League of Legends</td>
+                    <td class="data-table__cell">1095</td>
+                  </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--glow" id="inscripcion">
+      <div class="container split split--aside">
+        <div>
+          <span class="badge">Plazas limitadas</span>
+          <h2 class="section__title">Inscríbete al próximo torneo</h2>
+          <p class="section__lead">Completa tus datos, elige el torneo y te confirmaremos la plaza. Si vienes con equipo, indica el nombre y número de jugadores.</p>
+          <p class="section__lead"><strong>Importante:</strong> algunos torneos tienen cupo limitado, así que conviene reservar cuanto antes.</p>
+        </div>
+        <div class="form" id="form-torneo">
+          <h2 class="form__title">Formulario</h2>
+          <p class="form__intro">Solicita tu inscripción.</p>
+          <form class="form__body" action="#" method="post" novalidate data-exito="¡Inscripción enviada! Te confirmaremos la plaza por email.">
+              <div class="form__field">
+                <label class="form__label" for="tor-nombre">Nombre o nick</label>
+                <input class="form__control" type="text" id="tor-nombre" name="tor-nombre" placeholder="Nombre o nick" autocomplete="name" required>
+                <p class="form__error"></p>
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="tor-email">Email</label>
+                <input class="form__control" type="email" id="tor-email" name="tor-email" placeholder="tu@email.com" autocomplete="email" required>
+                <p class="form__error"></p>
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="tor-telefono">Teléfono</label>
+                <input class="form__control" type="tel" id="tor-telefono" name="tor-telefono" placeholder="Tu teléfono" autocomplete="tel">
+                <p class="form__error"></p>
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="tor-torneo">Torneo</label>
+                <select class="form__control" id="tor-torneo" name="tor-torneo" required>
+                <option value="">Elige torneo</option>
+                <option>Valorant 5vs5</option>
+                <option>EA FC 1vs1</option>
+                <option>League of Legends</option>
+                <option>Otro torneo</option>
+              </select>
+                <p class="form__error"></p>
+              </div>
+              <fieldset class="form__group">
+                <legend class="form__label">Modalidad</legend>
+                <label class="form__option"><input type="radio" name="tor-modo" value="individual" checked> Individual</label>
+                <label class="form__option"><input type="radio" name="tor-modo" value="equipo"> Por equipo</label>
+              </fieldset>
+              <div class="form__field">
+                <label class="form__label" for="tor-equipo">Equipo o dudas</label>
+                <textarea class="form__control form__control--area" id="tor-equipo" name="tor-equipo" placeholder="Nombre del equipo, número de jugadores o dudas"></textarea>
+                <p class="form__error"></p>
+              </div>
+              <div class="form__field">
+                <label class="form__option"><input class="form__check" type="checkbox" id="tor-acepto" name="tor-acepto" required><span>Acepto que me contactéis para confirmar la plaza</span></label>
+                <p class="form__error"></p>
+              </div>
+            <button class="btn btn--block" type="submit" title="Enviar inscripción">Enviar inscripción</button>
+            <p class="form__success" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <picture>
+            <source media="(min-width: 900px)" srcset="img/logo-gg-esports.webp" type="image/webp">
+            <source srcset="img/logo-gg-esports-small.webp" type="image/webp">
+            <img class="site-footer__logo" src="img/logo-gg-esports.png" alt="GG Esports" width="304" height="254" loading="lazy">
+          </picture>
+          <p>Gaming center, comunidad y torneos. Juega sin lag, compite y forma parte de GG.</p>
+        </div>
+        <nav aria-label="Navegación del pie de página">
+          <h2 class="site-footer__title">Navegación</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="index.html" title="Ir a la página de inicio">Inicio</a></li>
+            <li><a class="site-footer__link" href="reservas.html#reserva" title="Ir a la página de reservas">Reservar</a></li>
+            <li><a class="site-footer__link" href="torneos.html" title="Ver torneos y eventos">Eventos</a></li>
+            <li><a class="site-footer__link" href="comunidad.html" title="Ir a la comunidad">Comunidad</a></li>
+            <li><a class="site-footer__link" href="contacto.html" title="Ir a la página de contacto">Contacto</a></li>
+            <li><a class="site-footer__link" href="login.html" title="Iniciar sesión en tu cuenta">Iniciar sesión</a></li>
+            <li><a class="site-footer__link" href="registro.html" title="Crear una cuenta nueva">Registrarse</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="site-footer__title">Contacto</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="https://wa.me/34611123456" title="Escribir por WhatsApp (se abre en una pestaña nueva)" target="_blank" rel="noreferrer">WhatsApp: 611 123 456</a></li>
+            <li><a class="site-footer__link" href="mailto:hola@ggesports.com" title="Escribir un email a hola@ggesports.com">hola@ggesports.com</a></li>
+            <li><address>C/ Gamer, 24 · Madrid</address></li>
+          </ul>
+        </div>
+        <nav aria-label="Información legal">
+          <h2 class="site-footer__title">Legal</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="aviso-legal.html" title="Leer el aviso legal">Aviso legal</a></li>
+            <li><a class="site-footer__link" href="privacidad.html" title="Leer la política de privacidad">Política de privacidad</a></li>
+            <li><a class="site-footer__link" href="cookies.html" title="Leer la política de cookies">Política de cookies</a></li>
+            <li><a class="site-footer__link" href="terminos.html" title="Leer los términos y condiciones">Términos y condiciones</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="site-footer__legal">GG Esports © 2026 · Gaming center, comunidad y torneos</p>
+    </div>
+  </footer>
+  <button class="to-top" id="boton-arriba" type="button" aria-label="Volver arriba" title="Volver arriba"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up"></use></svg></button>
+</body>
+</html>

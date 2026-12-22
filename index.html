@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GG Esports | Gaming center, torneos y comunidad gamer</title>
+  <meta name="description" content="Gaming center con PCs de alto rendimiento, conexión ultrarrápida, torneos semanales y comunidad gamer. Reserva tu puesto en GG Esports.">
+  <link rel="canonical" href="https://ggesportspt2.netlify.app/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="64x64" href="img/favicon.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GG Esports">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="GG Esports | Gaming center, torneos y comunidad gamer">
+  <meta property="og:description" content="Gaming center con PCs de alto rendimiento, conexión ultrarrápida, torneos semanales y comunidad gamer. Reserva tu puesto en GG Esports.">
+  <meta property="og:url" content="https://ggesportspt2.netlify.app/">
+  <meta property="og:image" content="https://ggesportspt2.netlify.app/img/og-gg-esports.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logotipo de GG Esports">
+
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="icon-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="icon-desktop" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+    <symbol id="icon-gamepad" viewBox="0 0 24 24"><rect x="2.5" y="7" width="19" height="11" rx="5"/><path d="M7.5 10.5v4M5.5 12.5h4"/><circle cx="15.5" cy="11.5" r=".8"/><circle cx="18" cy="13.5" r=".8"/></symbol>
+    <symbol id="icon-headphones" viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/></symbol>
+    <symbol id="icon-rocket" viewBox="0 0 24 24"><path d="M12 3c4 2 6 6 5 11l-3 3h-4l-3-3c-1-5 1-9 5-11z"/><circle cx="12" cy="10" r="1.6"/><path d="m9 17-3 4 4-1M15 17l3 4-4-1"/></symbol>
+    <symbol id="icon-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H4a3 3 0 0 0 4 4M16 6h4a3 3 0 0 1-4 4"/><path d="M12 13v4M8 21h8M10 17h4v4h-4z"/></symbol>
+    <symbol id="icon-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14c2.6 0 4.5 2 4.5 5"/></symbol>
+  </svg>
+  <header class="site-header" id="cabecera">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="index.html" aria-label="GG Esports, ir al inicio" title="Ir a la página de inicio">
+        <picture>
+          <source media="(min-width: 900px)" srcset="img/logo-gg-esports.webp" type="image/webp">
+          <source srcset="img/logo-gg-esports-small.webp" type="image/webp">
+          <img class="site-header__logo-img" src="img/logo-gg-esports.png" alt="GG Esports" width="304" height="254">
+        </picture>
+      </a>
+      <button class="site-header__burger" id="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal" title="Abrir menú">
+        <span class="site-header__burger-line"></span>
+        <span class="site-header__burger-line"></span>
+        <span class="site-header__burger-line"></span>
+      </button>
+      <nav class="site-nav" id="menu-principal" aria-label="Navegación principal">
+        <ul class="site-nav__list">
+          <li><a href="index.html" aria-current="page" class="site-nav__link site-nav__link--active" title="Ir a la página de inicio">Inicio</a></li>
+          <li><a href="reservas.html#reserva" class="site-nav__link" title="Ir a la página de reservas">Reservar</a></li>
+          <li><a href="torneos.html" class="site-nav__link" title="Ver torneos y eventos">Eventos</a></li>
+          <li><a href="comunidad.html" class="site-nav__link" title="Ir a la comunidad">Comunidad</a></li>
+          <li><a href="contacto.html" class="site-nav__link" title="Ir a la página de contacto">Contacto</a></li>
+        </ul>
+        <div class="site-nav__actions">
+          <a class="btn btn--outline btn--small" href="login.html" title="Iniciar sesión en tu cuenta">Iniciar sesión</a>
+          <a class="btn btn--small" href="registro.html" title="Crear una cuenta nueva">Registrarse</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero hero--home" id="inicio">
+      <div class="container hero__inner hero__grid">
+        <div>
+          <span class="badge">Gaming center · Comunidad · Torneos</span>
+          <h1 class="hero__title">Vive el gaming <span class="hero__accent">al siguiente nivel</span></h1>
+          <p class="hero__text">Equipos de alto rendimiento, conexión ultrarrápida y comunidad gamer para jugar como se debe.</p>
+          <div class="btn-group">
+            <a class="btn" href="reservas.html#reserva" title="Ir a la página de reservas">Reservar ahora</a>
+            <a class="btn btn--outline" href="torneos.html" title="Ver torneos y eventos">Ver torneos</a>
+          </div>
+        </div>
+        <figure class="hero__visual">
+          <picture>
+            <source media="(min-width: 900px)" srcset="img/photo-1542751371-adc38448a05e_avif.webp">
+            <img class="hero__image" src="img/photo-1542751371-adc38448a05e_avif.webp" alt="Jugadores compitiendo en la sala de ordenadores de GG Esports" width="600" height="400">
+          </picture>
+          <figcaption class="hero__card">
+            <strong class="hero__card-title">Sin lag. Sin límites.</strong>
+            Juega, compite y forma parte de una comunidad real.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--light">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">¿Te suena esto?</h2>
+          <p class="section__lead">Jugar desde casa no siempre te permite disfrutar ni rendir al máximo.</p>
+        </div>
+        <ul class="grid grid--compact">
+          <li class="grid__item">
+            <article class="card card--light">
+              <span class="card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-bolt"></use></svg></span>
+              <h3 class="card__title">Lag constante</h3>
+              <p class="card__text">La conexión falla justo cuando más necesitas precisión.</p>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="card card--light">
+              <span class="card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-desktop"></use></svg></span>
+              <h3 class="card__title">Bajos FPS</h3>
+              <p class="card__text">Tu equipo no responde al ritmo de la partida.</p>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="card card--light">
+              <span class="card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-headphones"></use></svg></span>
+              <h3 class="card__title">Juegas solo</h3>
+              <p class="card__text">Falta ambiente, comunidad y motivación real.</p>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="card card--light">
+              <span class="card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-trophy"></use></svg></span>
+              <h3 class="card__title">No mejoras</h3>
+              <p class="card__text">Sin un buen entorno, avanzar se vuelve más difícil.</p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container split">
+        <div>
+          <h2 class="section__title">Todo lo que necesitas para rendir al máximo</h2>
+          <p class="section__lead">En GG Esports tienes un espacio preparado para jugar con potencia, comodidad y un ambiente competitivo real.</p>
+          <ul class="feature-list">
+            <li class="feature-list__item">PCs gaming de alto rendimiento</li>
+            <li class="feature-list__item">Conexión rápida y estable</li>
+            <li class="feature-list__item">Periféricos profesionales</li>
+            <li class="feature-list__item">Torneos, eventos y comunidad gamer</li>
+          </ul>
+        </div>
+        <figure class="media-box">
+          <picture>
+            <source media="(min-width: 900px)" srcset="img/photo-1593305841991-05c297ba4575_avif.webp">
+            <img class="media-box__img" src="img/photo-1593305841991-05c297ba4575_avif.webp" alt="Puesto gaming con monitor y periféricos profesionales" width="1200" height="800" loading="lazy">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="beneficios">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">No vengas solo a jugar. Ven a vivirlo.</h2>
+          <p class="section__lead">GG Esports convierte cada partida en una experiencia más competitiva, social y emocionante.</p>
+        </div>
+        <ul class="grid grid--cards">
+          <li class="grid__item">
+            <article class="card">
+              <span class="card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-rocket"></use></svg></span>
+              <h3 class="card__title">Mejora tu nivel</h3>
+              <p class="card__text">Juega con mejores condiciones y céntrate en lo importante: tu skill.</p>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="card">
+              <span class="card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-gamepad"></use></svg></span>
+              <h3 class="card__title">Juega sin límites</h3>
+              <p class="card__text">Olvídate del lag, los tirones y los equipos que no responden.</p>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="card">
+              <span class="card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-users"></use></svg></span>
+              <h3 class="card__title">Comunidad gamer</h3>
+              <p class="card__text">Conoce jugadores, compite en torneos y forma parte de algo más grande.</p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="confianza">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Una comunidad que no para de crecer</h2>
+          <p class="section__lead">Jugadores que buscan rendimiento, ambiente y una experiencia gaming real.</p>
+        </div>
+        <ul class="grid grid--cards stat-row">
+          <li class="grid__item">
+            <div class="stat">
+              <strong class="stat__value">+500</strong>
+              <span class="stat__label">jugadores activos</span>
+            </div>
+          </li>
+          <li class="grid__item">
+            <div class="stat">
+              <strong class="stat__value">4.9/5</strong>
+              <span class="stat__label">valoración media</span>
+            </div>
+          </li>
+          <li class="grid__item">
+            <div class="stat">
+              <strong class="stat__value">10+</strong>
+              <span class="stat__label">torneos al mes</span>
+            </div>
+          </li>
+        </ul>
+        <ul class="grid grid--cards">
+          <li class="grid__item">
+            <article class="card testimonial">
+              <blockquote class="testimonial__quote">“Desde que juego en GG Esports, mi experiencia ha cambiado completamente.”</blockquote>
+              <p class="testimonial__author">Álex · Valorant player</p>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="card testimonial">
+              <blockquote class="testimonial__quote">“Los equipos van perfectos y el ambiente es brutal.”</blockquote>
+              <p class="testimonial__author">Marta · League of Legends</p>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="card testimonial">
+              <blockquote class="testimonial__quote">“Aquí he conocido gente con la que juego cada semana.”</blockquote>
+              <p class="testimonial__author">Dani · Fortnite player</p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--glow" id="preguntas-frecuentes">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Preguntas frecuentes</h2>
+          <p class="section__lead">Todo lo que necesitas saber antes de venir a GG Esports.</p>
+        </div>
+        <ul class="grid grid--wide faq">
+          <li class="grid__item">
+            <article class="faq__item">
+              <h3 class="faq__question">
+                <button class="faq__button" type="button" aria-expanded="false" aria-controls="faq-1" title="Mostrar u ocultar la respuesta: ¿Necesito reservar antes de venir?">¿Necesito reservar antes de venir?</button>
+              </h3>
+              <div class="faq__answer" id="faq-1">
+                <p class="faq__text">Recomendamos reservar para asegurar disponibilidad, especialmente en horarios de tarde, fines de semana y días de torneo.</p>
+              </div>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="faq__item">
+              <h3 class="faq__question">
+                <button class="faq__button" type="button" aria-expanded="false" aria-controls="faq-2" title="Mostrar u ocultar la respuesta: ¿Puedo venir con amigos?">¿Puedo venir con amigos?</button>
+              </h3>
+              <div class="faq__answer" id="faq-2">
+                <p class="faq__text">Sí. Tenemos packs de grupo, salas privadas y zonas preparadas para squads, equipos y quedadas gamer.</p>
+              </div>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="faq__item">
+              <h3 class="faq__question">
+                <button class="faq__button" type="button" aria-expanded="false" aria-controls="faq-3" title="Mostrar u ocultar la respuesta: ¿Qué juegos hay disponibles?">¿Qué juegos hay disponibles?</button>
+              </h3>
+              <div class="faq__answer" id="faq-3">
+                <p class="faq__text">Disponemos de títulos competitivos como Valorant, League of Legends, EA FC, Fortnite, Counter-Strike y otros juegos populares.</p>
+              </div>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="faq__item">
+              <h3 class="faq__question">
+                <button class="faq__button" type="button" aria-expanded="false" aria-controls="faq-4" title="Mostrar u ocultar la respuesta: ¿Se pueden organizar cumpleaños o eventos?">¿Se pueden organizar cumpleaños o eventos?</button>
+              </h3>
+              <div class="faq__answer" id="faq-4">
+                <p class="faq__text">Sí. Puedes reservar salas privadas y packs especiales para cumpleaños, eventos, quedadas gaming o entrenamientos de equipo.</p>
+              </div>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="faq__item">
+              <h3 class="faq__question">
+                <button class="faq__button" type="button" aria-expanded="false" aria-controls="faq-5" title="Mostrar u ocultar la respuesta: ¿Hay torneos semanales?">¿Hay torneos semanales?</button>
+              </h3>
+              <div class="faq__answer" id="faq-5">
+                <p class="faq__text">Sí. Organizamos torneos frecuentes con rankings, premios, retos y momentos destacados para la comunidad GG.</p>
+              </div>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="faq__item">
+              <h3 class="faq__question">
+                <button class="faq__button" type="button" aria-expanded="false" aria-controls="faq-6" title="Mostrar u ocultar la respuesta: ¿Qué incluye la membresía?">¿Qué incluye la membresía?</button>
+              </h3>
+              <div class="faq__answer" id="faq-6">
+                <p class="faq__text">Las membresías incluyen descuentos, prioridad en reservas, acceso VIP y ventajas exclusivas para jugadores habituales.</p>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--cta">
+      <div class="container">
+        <h2 class="section__title section__title--xl">Reserva ahora tu puesto</h2>
+        <p class="section__lead">Juega al siguiente nivel en GG Esports.</p>
+        <a class="btn" href="reservas.html#reserva" title="Ir a la página de reservas">Reservar ahora</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <picture>
+            <source media="(min-width: 900px)" srcset="img/logo-gg-esports.webp" type="image/webp">
+            <source srcset="img/logo-gg-esports-small.webp" type="image/webp">
+            <img class="site-footer__logo" src="img/logo-gg-esports.png" alt="GG Esports" width="304" height="254" loading="lazy">
+          </picture>
+          <p>Gaming center, comunidad y torneos. Juega sin lag, compite y forma parte de GG.</p>
+        </div>
+        <nav aria-label="Navegación del pie de página">
+          <h2 class="site-footer__title">Navegación</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="index.html" title="Ir a la página de inicio">Inicio</a></li>
+            <li><a class="site-footer__link" href="reservas.html#reserva" title="Ir a la página de reservas">Reservar</a></li>
+            <li><a class="site-footer__link" href="torneos.html" title="Ver torneos y eventos">Eventos</a></li>
+            <li><a class="site-footer__link" href="comunidad.html" title="Ir a la comunidad">Comunidad</a></li>
+            <li><a class="site-footer__link" href="contacto.html" title="Ir a la página de contacto">Contacto</a></li>
+            <li><a class="site-footer__link" href="login.html" title="Iniciar sesión en tu cuenta">Iniciar sesión</a></li>
+            <li><a class="site-footer__link" href="registro.html" title="Crear una cuenta nueva">Registrarse</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="site-footer__title">Contacto</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="https://wa.me/34611123456" title="Escribir por WhatsApp (se abre en una pestaña nueva)" target="_blank" rel="noreferrer">WhatsApp: 611 123 456</a></li>
+            <li><a class="site-footer__link" href="mailto:hola@ggesports.com" title="Escribir un email a hola@ggesports.com">hola@ggesports.com</a></li>
+            <li><address>C/ Gamer, 24 · Madrid</address></li>
+          </ul>
+        </div>
+        <nav aria-label="Información legal">
+          <h2 class="site-footer__title">Legal</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="aviso-legal.html" title="Leer el aviso legal">Aviso legal</a></li>
+            <li><a class="site-footer__link" href="privacidad.html" title="Leer la política de privacidad">Política de privacidad</a></li>
+            <li><a class="site-footer__link" href="cookies.html" title="Leer la política de cookies">Política de cookies</a></li>
+            <li><a class="site-footer__link" href="terminos.html" title="Leer los términos y condiciones">Términos y condiciones</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="site-footer__legal">GG Esports © 2026 · Gaming center, comunidad y torneos</p>
+    </div>
+  </footer>
+  <button class="to-top" id="boton-arriba" type="button" aria-label="Volver arriba" title="Volver arriba"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up"></use></svg></button>
+</body>
+</html>
